@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: shadebook
+    runtime: static
+    buildCommand: test -f dist/index.html
+    staticPublishPath: ./dist
